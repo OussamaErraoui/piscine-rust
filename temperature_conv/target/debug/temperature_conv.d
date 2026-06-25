@@ -1,0 +1,1 @@
+/home/oerraoui/Desktop/piscine-rust/temperature_conv/target/debug/temperature_conv: /home/oerraoui/Desktop/piscine-rust/temperature_conv/src/lib.rs /home/oerraoui/Desktop/piscine-rust/temperature_conv/src/main.rs
