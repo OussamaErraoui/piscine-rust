@@ -1,7 +1,6 @@
 use scalar::*;
 
 fn main() {
-
     // sum
     println!("sum: {}", sum(234, 2)); // 'sum: 236'
     println!("sum: {}", sum(1, 255)); // 'ERROR: attempt to add with overflow'
