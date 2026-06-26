@@ -1,0 +1,10 @@
+   0.097626807s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for matrix_transposition v0.1.0 (/home/oerraoui/Desktop/piscine-rust/matrix_transposition)/Check { test: false }/TargetInner { ..: lib_target("matrix_transposition", ["lib"], "/home/oerraoui/Desktop/piscine-rust/matrix_transposition/src/lib.rs", Edition2021) }
+   0.097655199s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.097760482s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for matrix_transposition v0.1.0 (/home/oerraoui/Desktop/piscine-rust/matrix_transposition)/Check { test: true }/TargetInner { ..: lib_target("matrix_transposition", ["lib"], "/home/oerraoui/Desktop/piscine-rust/matrix_transposition/src/lib.rs", Edition2021) }
+   0.097770601s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.097852954s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for matrix_transposition v0.1.0 (/home/oerraoui/Desktop/piscine-rust/matrix_transposition)/Check { test: false }/TargetInner { name: "matrix_transposition", doc: true, ..: with_path("/home/oerraoui/Desktop/piscine-rust/matrix_transposition/src/main.rs", Edition2021) }
+   0.097859168s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.097937952s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for matrix_transposition v0.1.0 (/home/oerraoui/Desktop/piscine-rust/matrix_transposition)/Check { test: true }/TargetInner { name: "matrix_transposition", doc: true, ..: with_path("/home/oerraoui/Desktop/piscine-rust/matrix_transposition/src/main.rs", Edition2021) }
+   0.097943356s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+    Checking matrix_transposition v0.1.0 (/home/oerraoui/Desktop/piscine-rust/matrix_transposition)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.22s

@@ -1,0 +1,10 @@
+   0.091861856s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for groceries v0.1.0 (/home/oerraoui/Desktop/piscine-rust/groceries)/Check { test: false }/TargetInner { ..: lib_target("groceries", ["lib"], "/home/oerraoui/Desktop/piscine-rust/groceries/src/lib.rs", Edition2021) }
+   0.091888208s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.091974692s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for groceries v0.1.0 (/home/oerraoui/Desktop/piscine-rust/groceries)/Check { test: true }/TargetInner { ..: lib_target("groceries", ["lib"], "/home/oerraoui/Desktop/piscine-rust/groceries/src/lib.rs", Edition2021) }
+   0.091978979s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.092028921s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for groceries v0.1.0 (/home/oerraoui/Desktop/piscine-rust/groceries)/Check { test: false }/TargetInner { name: "groceries", doc: true, ..: with_path("/home/oerraoui/Desktop/piscine-rust/groceries/src/main.rs", Edition2021) }
+   0.092032726s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.092086740s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for groceries v0.1.0 (/home/oerraoui/Desktop/piscine-rust/groceries)/Check { test: true }/TargetInner { name: "groceries", doc: true, ..: with_path("/home/oerraoui/Desktop/piscine-rust/groceries/src/main.rs", Edition2021) }
+   0.092089472s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+    Checking groceries v0.1.0 (/home/oerraoui/Desktop/piscine-rust/groceries)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.20s
