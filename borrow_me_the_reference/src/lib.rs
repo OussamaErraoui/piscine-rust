@@ -1,14 +1,18 @@
 pub fn delete_and_backspace(s: &mut String) {
-    let mut res = String::new();
+    let s_copy = s.clone();
+    s.clear();
 
-    for c in s.chars(){
-        if c == '+' || c == '-'{ res.pop(); 
-        } else {  res.push(c); }
+    let mut sn = 0;
+    for v in s_copy.chars() {
+        if v == '-' {
+            s.pop();
+        } else if v == '+' { sn += 1; } else if sn > 0 {
+            sn -= 1;
+        } else {
+            s.push(v);
+        }
     }
-
-    *s = res;
 }
-
 
 
 pub fn do_operations(v: &mut [String]) {
